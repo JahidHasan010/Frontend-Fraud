@@ -23,7 +23,8 @@ function ActionQueue() {
 
   // --- WebSocket কানেকশন (অপরিবর্তিত) ---
   useEffect(() => {
-    const ws = new WebSocket('ws://127.0.0.1:8000/ws');
+    // const ws = new WebSocket('ws://127.0.0.1:8000/ws');
+    const ws = new WebSocket('wss://backend-fraud.onrender.com/ws');
     ws.onopen = () => console.log('WebSocket Connected to AI Engine.');
     ws.onmessage = (event) => {
       try {
